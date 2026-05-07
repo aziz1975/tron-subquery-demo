@@ -1,0 +1,34 @@
+{
+  "name": "tron-subquery-demo",
+  "version": "0.1.0",
+  "description": "SubQuery demo project indexing TRON USDT TRC20 transfers via the Ethereum-compatible JSON-RPC API.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "subql build",
+    "codegen": "subql codegen",
+    "dev": "npm run codegen && npm run build && docker compose up --remove-orphans",
+    "start:docker": "docker compose up --remove-orphans",
+    "test": "npm run build",
+    "clean": "rm -rf dist src/types project.yaml .data"
+  },
+  "repository": "",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@subql/types-ethereum": "^4.2.3",
+    "assert": "^2.1.0"
+  },
+  "devDependencies": {
+    "@subql/cli": "^6.6.3",
+    "@subql/node-ethereum": "^6.5.0",
+    "@types/node": "^20.17.32",
+    "ethers": "^5.7.2",
+    "typescript": "^5.8.3"
+  },
+  "files": [
+    "dist",
+    "schema.graphql",
+    "project.ts",
+    "project.yaml"
+  ]
+}

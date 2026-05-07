@@ -1,0 +1,16 @@
+# Add @index to fields that are likely to be filtered or sorted in GraphQL queries.
+
+type Transfer @entity {
+  id: ID!
+  transactionHash: String! @index
+  logIndex: Int!
+  blockHeight: BigInt! @index
+  contractAddress: String! @index
+  tokenSymbol: String!
+  tokenDecimals: Int!
+  from: String! @index
+  to: String! @index
+  fromTronHex: String! @index
+  toTronHex: String! @index
+  value: BigInt!
+}

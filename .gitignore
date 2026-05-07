@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Generated SubQuery/build output
+dist/
+src/types/
+project.yaml
+
+# Local Docker/Postgres data
+.data/
+
+# Local environment files
+.env
+
+# Logs and OS files
+*.log
+.DS_Store
